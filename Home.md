@@ -1,8 +1,8 @@
 Welcome to the COMP3607_Jeopardy_Project wiki!
 
 Group 4
-Cidney-Leigh Wilson Bellamy
-Satyam Mahadeo
+Cidney-Leigh Wilson Bellamy, 
+Satyam Mahadeo, 
 Isaiah Rambhajan
 
 
