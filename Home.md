@@ -2,8 +2,7 @@ Welcome to the COMP3607_Jeopardy_Project wiki!
 
 **Group 4**
 Cidney-Leigh Wilson Bellamy, 
-Satyam Mahadeo, 
-Isaiah Rambhajan
+Satyam Mahadeo
 
 
 **Design Patterns Used:**
